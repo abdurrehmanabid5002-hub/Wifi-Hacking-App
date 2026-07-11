@@ -26,7 +26,7 @@ public class WifiService {
     private Process currentProcess;
 
     private final boolean isWindows = System.getProperty("os.name").toLowerCase().contains("win");
-    private String interfaceName = "wlan0";
+    private String interfaceName = "wlan0mon";
 
     public ObservableList<WifiNetwork> getNetworks() {
         return networks;
